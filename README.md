@@ -52,4 +52,6 @@ This project was created to practice HTML, CSS, and JavaScript while building a 
 
 ---
 
+Project Preview https://safayetsajidd.github.io/Expense-Tracker
+
 Made with using HTML, CSS & JavaScript.
