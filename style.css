@@ -1,0 +1,335 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #0f1020;
+  color: #f5f5f7;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 850px;
+  margin: auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  color: #a78bfa;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.header h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.subtitle,
+.history-subtitle {
+  color: #9293a7;
+  font-size: 13px;
+}
+
+.currency {
+  background: #24213b;
+  color: #c4b5fd;
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.balance-card {
+  background: linear-gradient(135deg, #7151d9, #4832a0);
+  padding: 30px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+  box-shadow: 0 12px 35px rgba(88, 65, 180, 0.18);
+}
+
+.balance-card p,
+.balance-card span {
+  color: #e0d9ff;
+  font-size: 13px;
+}
+
+.balance-card h2 {
+  font-size: 38px;
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.summary-card {
+  background: #191a2e;
+  border: 1px solid #292a42;
+  border-radius: 15px;
+  padding: 22px;
+}
+
+.summary-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #a5a5b7;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.summary-icon {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.income-card .summary-icon,
+.income-card h3 {
+  color: #4ade80;
+}
+
+.expense-card .summary-icon,
+.expense-card h3 {
+  color: #fb7185;
+}
+
+.summary-card h3 {
+  font-size: 24px;
+  overflow-wrap: anywhere;
+}
+
+.form-section,
+.history-section {
+  background: #191a2e;
+  border: 1px solid #292a42;
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 22px;
+}
+
+.form-section h2,
+.history-section h2 {
+  font-size: 18px;
+  margin-bottom: 22px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-group label {
+  font-size: 12px;
+  color: #b8b8c8;
+}
+
+input,
+select {
+  width: 100%;
+  background: #101122;
+  color: #f5f5f7;
+  border: 1px solid #34354e;
+  border-radius: 9px;
+  padding: 13px;
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #a78bfa;
+}
+
+.add-button {
+  width: 100%;
+  background: #8b5cf6;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 9px;
+  margin-top: 20px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.add-button:hover {
+  background: #7544e8;
+  transform: translateY(-1px);
+}
+
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.history-header h2 {
+  margin-bottom: 7px;
+}
+
+.history-header select {
+  width: auto;
+  min-width: 115px;
+}
+
+.transaction-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.transaction {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  background: #101122;
+  border: 1px solid #292a42;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.transaction-info {
+  min-width: 0;
+}
+
+.transaction-info h3 {
+  font-size: 14px;
+  margin-bottom: 6px;
+  overflow-wrap: anywhere;
+}
+
+.transaction-info p {
+  font-size: 11px;
+  color: #9293a7;
+}
+
+.transaction-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.transaction-amount {
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.transaction-amount.income {
+  color: #4ade80;
+}
+
+.transaction-amount.expense {
+  color: #fb7185;
+}
+
+.delete-button {
+  background: #302033;
+  color: #fb7185;
+  border: none;
+  border-radius: 7px;
+  padding: 8px 10px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.delete-button:hover {
+  background: #4a2639;
+}
+
+.empty-message {
+  color: #9293a7;
+  text-align: center;
+  font-size: 13px;
+  padding: 25px 10px;
+}
+
+footer {
+  text-align: center;
+  color: #74758a;
+  font-size: 11px;
+  padding: 15px 0;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 25px 14px;
+  }
+
+  .header h1 {
+    font-size: 24px;
+  }
+
+  .balance-card {
+    padding: 23px;
+  }
+
+  .balance-card h2 {
+    font-size: 31px;
+  }
+
+  .summary {
+    gap: 10px;
+  }
+
+  .summary-card {
+    padding: 16px;
+  }
+
+  .summary-card h3 {
+    font-size: 18px;
+  }
+
+  .form-section,
+  .history-section {
+    padding: 18px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .transaction {
+    align-items: flex-start;
+  }
+
+  .transaction-actions {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+  }
+}
